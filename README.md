@@ -128,10 +128,7 @@ width="30px"
 style="padding-right: 10px"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg"
 />
-<br/>
-<br/>
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=matheuz101&show_icons=true&theme=dark)
 <br/>
 <br/>
 
