@@ -80,6 +80,16 @@ Me chamo Matheus Augusto Alves Ramos, tenho 17 anos e sou natural de Minas Gerai
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
 />
+
+<img
+align="left"
+alt="Figma"
+title="Figma"
+width="30px"
+style="padding-right: 10px"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg"
+/>
+
 <img 
     align="left" 
     alt="Git" 
@@ -119,6 +129,33 @@ title="Kotlin"
 width="30px"
 style="padding-right: 10px"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg"
+/>
+
+<img
+align="left"
+alt="Swift"
+title="Swift"
+width="30px"
+style="padding-right: 10px"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg"
+/>
+
+<img
+align="left"
+alt="Codex"
+title="Codex"
+width="30px"
+style="padding-right: 10px"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/codex/codex-original.svg"
+/>
+
+<img
+align="left"
+alt="Claude Code"
+title="Claude Code"
+width="30px"
+style="padding-right: 10px"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claudecode/claudecode-original.svg"
 />
 
 <br/>
